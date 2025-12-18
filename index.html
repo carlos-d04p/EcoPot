@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoPot Smart | Automatización y Cuidado de Plantas</title>
+    <meta name="description" content="EcoPot Smart: Sistema de riego automatizado con sensores capacitivos y ahorro de agua.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="./public/styles.css">
+</head>
+<body>
+    <div id="app">
+        <!-- El contenido será renderizado dinámicamente aquí -->
+        <header id="navbar-container"></header>
+        <main id="main-content"></main>
+        <footer id="footer-container"></footer>
+    </div>
+
+    <!-- Scripts (Carga Secuencial para compatibilidad local file://) -->
+    <!-- 1. Datos -->
+    <script src="./models/Product.js"></script>
+    
+    <!-- 2. Vistas (Componentes) -->
+    <script src="./views/NavbarView.js"></script>
+    <script src="./views/FooterView.js"></script>
+    <script src="./views/HomeView.js"></script>
+    <script src="./views/ProductView.js"></script>
+    <script src="./views/PricingView.js"></script>
+    <script src="./views/SustainabilityView.js"></script>
+    <script src="./views/ContactView.js"></script>
+    
+    <!-- 3. Controlador Principal -->
+    <script src="./controllers/AppController.js"></script>
+</body>
+</html>
